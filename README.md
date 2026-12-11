@@ -11,5 +11,5 @@ These apps are built to serve our church community and help everyone stay connec
 
 If this app has been a blessing to you, please consider partnering with me through a donation. Your generosity directly covers server and development costs—and enables me to build more tools for our church. Thank you for your prayers and support!
 
-<img width="1080" height="2036" alt="image" src="https://github.com/user-attachments/assets/addd0089-f382-4e38-b3a5-00b511282420" />
+<img width="1080" height="2036" style="max-width:100%;width:600px;height:auto;" alt="image" src="https://github.com/user-attachments/assets/addd0089-f382-4e38-b3a5-00b511282420" />
 
