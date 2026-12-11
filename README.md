@@ -101,11 +101,4 @@ Lampstand v28.3 – Features
 - Windows and Mac installers
 - 30-day free trial and activation
 
-<script charset="utf-8" type="text/javascript" src="//js-na2.hsforms.net/forms/embed/v2.js"></script>
-<script>
-  hbspt.forms.create({
-    portalId: "245465722",
-    formId: "3eaa1cde-d526-41c7-b113-ac528676bd58",
-    region: "na2"
-  });
-</script>
+
