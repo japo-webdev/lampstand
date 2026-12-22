@@ -14,7 +14,7 @@ If this app has been a blessing to you, please consider partnering with me throu
 <img width="1080" height="2036" style="max-width:100%;width:600px;height:auto;" alt="image" src="https://github.com/user-attachments/assets/addd0089-f382-4e38-b3a5-00b511282420" />
 
 
-Lampstand v28.3 – Features
+Features
 
 - Scripture search by reference, book/chapter, exact words, or any word
 - KJV built in (offline)
